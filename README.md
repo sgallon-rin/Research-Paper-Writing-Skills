@@ -65,16 +65,36 @@ cp -R research-paper-writing .claude/skills/
 
 In prompts, explicitly request this skill, for example: `Please use the research-paper-writing skill`.
 
-### 3) Gemini
+### 3) Gemini CLI
 
-Copy this skill into your Gemini skills directory:
+Copy this skill into your Gemini CLI skills directory:
 
 ```bash
 mkdir -p "$HOME/.gemini/skills"
 cp -R research-paper-writing "$HOME/.gemini/skills/"
 ```
 
-Then ask concrete tasks in Gemini (for example, rewriting an Abstract with claim-evidence checks).
+Then ask concrete tasks in Gemini CLI (for example, rewriting an Abstract with claim-evidence checks).
+
+### 4) Antigravity
+
+Use either a global or project-level installation.
+
+Global:
+
+```bash
+mkdir -p "$HOME/.gemini/config/skills"
+cp -R research-paper-writing "$HOME/.gemini/config/skills/"
+```
+
+Project-level:
+
+```bash
+mkdir -p .agents/skills
+cp -R research-paper-writing .agents/skills/
+```
+
+Invoke it directly with `/research-paper-writing`, or simply describe your paper writing/revision task to trigger it automatically.
 
 ## Credits
 

@@ -63,16 +63,36 @@ cp -R research-paper-writing .claude/skills/
 
 使用时建议在提示词中显式指定，例如：`Please use the research-paper-writing skill`。
 
-### 3) Gemini
+### 3) Gemini CLI
 
-可将该技能复制到 Gemini 的技能目录：
+可将该技能复制到 Gemini CLI 的技能目录：
 
 ```bash
 mkdir -p "$HOME/.gemini/skills"
 cp -R research-paper-writing "$HOME/.gemini/skills/"
 ```
 
-随后在 Gemini 中直接给出具体任务（例如：重写 Abstract 并做 claim-evidence 检查）。
+随后在 Gemini CLI 中直接给出具体任务（例如：重写 Abstract 并做 claim-evidence 检查）。
+
+### 4) Antigravity
+
+可选择全局安装或项目级安装。
+
+全局安装：
+
+```bash
+mkdir -p "$HOME/.gemini/config/skills"
+cp -R research-paper-writing "$HOME/.gemini/config/skills/"
+```
+
+项目级安装：
+
+```bash
+mkdir -p .agents/skills
+cp -R research-paper-writing .agents/skills/
+```
+
+使用时可直接输入 `/research-paper-writing` 触发，或在对话中直接描述论文写作与修改任务由 Agent 自动调用。
 
 ## 致谢
 
